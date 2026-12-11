@@ -204,14 +204,14 @@
 
     .choice-btn {
       width: 100%;
-      min-height: 52px;
+      min-height: 54px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       background: var(--bg);
       border: 1.5px solid rgba(185, 154, 96, 0.45);
       color: var(--text);
-      padding: 0.8rem 1rem;
+      padding: 0.65rem 1rem;
       border-radius: 12px;
       font-size: 1rem;
       font-weight: 600;
@@ -243,20 +243,16 @@
     .choice-left {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
+      gap: 0.8rem;
     }
 
-    .icon-badge {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
-      background: var(--surface);
-      border: 1px solid rgba(185, 154, 96, 0.35);
+    .suspect-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
       flex-shrink: 0;
+      display: block;
     }
 
     .check {
@@ -410,6 +406,15 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 0.6rem;
+    }
+
+    .culprit-mini-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: block;
     }
 
     .room-grid {
@@ -601,23 +606,38 @@
 
       <div class="option-list" id="suspectList" role="group" aria-label="Verdächtige auswählen">
         <button type="button" class="choice-btn" data-id="christkind">
-          <span class="choice-left"><span class="icon-badge">✨</span> Christkind</span>
+          <span class="choice-left">
+            <img src="assets/1_2.png" alt="Christkind" class="suspect-avatar" />
+            <span>Christkind</span>
+          </span>
           <span class="check">✓</span>
         </button>
         <button type="button" class="choice-btn" data-id="nikolaus">
-          <span class="choice-left"><span class="icon-badge">📜</span> Nikolaus</span>
+          <span class="choice-left">
+            <img src="assets/2_2.png" alt="Nikolaus" class="suspect-avatar" />
+            <span>Nikolaus</span>
+          </span>
           <span class="check">✓</span>
         </button>
         <button type="button" class="choice-btn" data-id="krampus">
-          <span class="choice-left"><span class="icon-badge"> horns </span> Krampus</span>
+          <span class="choice-left">
+            <img src="assets/3_2.png" alt="Krampus" class="suspect-avatar" />
+            <span>Krampus</span>
+          </span>
           <span class="check">✓</span>
         </button>
         <button type="button" class="choice-btn" data-id="weihnachtsmann">
-          <span class="choice-left"><span class="icon-badge">🎒</span> Weihnachtsmann</span>
+          <span class="choice-left">
+            <img src="assets/4_2.png" alt="Weihnachtsmann" class="suspect-avatar" />
+            <span>Weihnachtsmann</span>
+          </span>
           <span class="check">✓</span>
         </button>
         <button type="button" class="choice-btn" data-id="wichtel">
-          <span class="choice-left"><span class="icon-badge">🗝️</span> Wichtel</span>
+          <span class="choice-left">
+            <img src="assets/5_2.png" alt="Wichtel" class="suspect-avatar" />
+            <span>Wichtel</span>
+          </span>
           <span class="check">✓</span>
         </button>
       </div>
@@ -651,7 +671,6 @@
         <p>Bei der abschließenden Auswertung der Standortaufzeichnungen kam eine entscheidende Information ans Licht:</p>
       </div>
 
-      <!-- Optionales Asset für Beweisstück 09 (Schloss/Kamera) kann hier ergänzend eingebunden werden -->
       <div class="aktenblatt">
         <div class="aktenblatt-label">Aktenblatt • Beweisstück 09</div>
         <p class="aktenblatt-clue">
@@ -690,11 +709,17 @@
         <div class="section-title">A. Wer hat das letzte Vanillekipferl gegessen?</div>
         <div class="two-col-grid" id="culpritGroup" role="group" aria-label="Täterperson auswählen">
           <button type="button" class="choice-btn" data-culprit="christkind">
-            <span class="choice-left">Christkind</span>
+            <span class="choice-left">
+              <img src="assets/1_2.png" alt="Christkind" class="culprit-mini-avatar" />
+              <span>Christkind</span>
+            </span>
             <span class="check">✓</span>
           </button>
           <button type="button" class="choice-btn" data-culprit="weihnachtsmann">
-            <span class="choice-left">Weihnachtsmann</span>
+            <span class="choice-left">
+              <img src="assets/4_2.png" alt="Weihnachtsmann" class="culprit-mini-avatar" />
+              <span>Weihnachtsmann</span>
+            </span>
             <span class="check">✓</span>
           </button>
         </div>
@@ -1021,3 +1046,4 @@
   </script>
 </body>
 </html>
+```[cite: 29, 30, 31, 32, 33, 34]
