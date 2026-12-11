@@ -1,0 +1,11 @@
+{
+  "name": "akte-vanillekipferl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gemeinsame Ermittlungsrunde für das Weihnachtspubquiz",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/spiel.test.mjs"
+  },
+  "engines": { "node": ">=24" }
+}
